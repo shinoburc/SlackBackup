@@ -1,0 +1,7 @@
+{
+  "OAuthAccessToken": "xoxo-your-token",
+  "BackupDirectory": "./backup",
+  "BackupHistoryDirectory": "./backup/channels",
+  "HTMLOutputDirectory": "./backup/web",
+  "BackupTargetChannels": "UserMayAccess"
+}
